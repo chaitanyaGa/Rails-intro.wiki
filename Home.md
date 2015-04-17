@@ -18,5 +18,5 @@ Express Your Ideas through a Computer
 
 Stay Current with Web Changes
 
-
+[Read more](http://blog.teamtreehouse.com/reasons-why-every-web-designer-needs-to-learn-rails)
 now DIY
