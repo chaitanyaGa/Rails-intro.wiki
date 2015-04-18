@@ -18,6 +18,15 @@ So many databases..
 But what if the client comes in and says that he wants to move the database to MySQL or maybe Postgres. What then ??
 
 **Migrations** to rescue:
+
 Migrations are a convenient way to alter your database schema over time in a consistent and easy way. They use a Ruby DSL so that you don't have to write SQL by hand, allowing your schema and changes to be database independent.
 
-Migrations to the rescue !! 
+`class CreateProducts < ActiveRecord::Migration  
+  def change  
+    create_table :products do |t|  
+      t.string :name  
+      t.text :description  
+      t.timestamps null: false  
+    end  
+  end  
+end`
