@@ -21,6 +21,8 @@ But what if the client comes in and says that he wants to move the database to M
 
 Migrations are a convenient way to alter your database schema over time in a consistent and easy way. They use a Ruby DSL so that you don't have to write SQL by hand, allowing your schema and changes to be database independent.
 
+`rails generate migration AddPartNumberToProducts'
+
 ```
 class CreateArticle < ActiveRecord::Migration  
   def change  
