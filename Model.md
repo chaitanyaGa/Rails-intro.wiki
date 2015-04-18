@@ -22,10 +22,10 @@ But what if the client comes in and says that he wants to move the database to M
 Migrations are a convenient way to alter your database schema over time in a consistent and easy way. They use a Ruby DSL so that you don't have to write SQL by hand, allowing your schema and changes to be database independent.
 
 ```
-class CreateProducts < ActiveRecord::Migration  
+class CreateArticle < ActiveRecord::Migration  
   def change  
-    create_table :products do |t|  
-      t.string :name  
+    create_table :articles do |t|  
+      t.string :title  
       t.text :description  
       t.timestamps null: false  
     end  
