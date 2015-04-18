@@ -5,7 +5,7 @@ MVC architecture(Separation of concerns)
 Convention over Configuration (so called magic)
 
 Don't Repeat Yourself(DRY)
-
+ORM
 ActiveRecord
 
 Why rails?
