@@ -11,15 +11,15 @@ ORM
 ActiveRecord
 
 
-*Represent models and their data.
+* Represent models and their data.
 
-*Represent associations between these models.
+* Represent associations between these models.
 
-*Represent inheritance hierarchies through related models.
+* Represent inheritance hierarchies through related models.
 
-*Validate models before they get persisted to the database.
+* Validate models before they get persisted to the database.
 
-*Perform database operations in an object-oriented fashion
+* Perform database operations in an object-oriented fashion
 
 
 Why rails?
