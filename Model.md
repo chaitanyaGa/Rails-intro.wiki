@@ -8,3 +8,16 @@ Naming Conventions
 *Model Class - Singular with the first letter of each word capitalized (e.g. BlogAuthor).
 
 *Foreign Key - Follow the pattern singularized_table_name_id (e.g blog_author_id)
+
+Databases: sqlite3, Postgresql, oracle, acses, mysql, mongodb...............on and on
+
+OMG!!
+
+So many databases..
+
+But what if the client comes in and says that he wants to move the database to MySQL or maybe Postgres. What then ??
+
+**Migrations** to rescue:
+Migrations are a convenient way to alter your database schema over time in a consistent and easy way. They use a Ruby DSL so that you don't have to write SQL by hand, allowing your schema and changes to be database independent.
+
+Migrations to the rescue !! 
